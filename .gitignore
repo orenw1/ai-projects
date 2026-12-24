@@ -18,3 +18,5 @@ npm-debug.log*
 # Build / misc
 dist/
 coverage/
+
+.cursor/mcp.json
